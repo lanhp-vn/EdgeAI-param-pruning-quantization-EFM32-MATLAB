@@ -145,8 +145,4 @@ Refer to `MAIN.mlx` for complete implementation of:
 
 ### Hardware
 - EFM32 Giant Gecko Starter Kit (BRD2200C Rev A01)
-- Simplicity Studio v5 development environment
-
-## Conclusion
-
-This project successfully demonstrates the effectiveness of iterative pruning for neural network compression while maintaining high accuracy performance. The 90% pruned model achieves excellent results (99.04% accuracy) suitable for edge deployment scenarios. While memory and energy savings were limited by the fixed inference architecture, the reduced parameter count provides benefits for model storage and potential acceleration on specialized hardware. The combination of pruning and quantization techniques offers a comprehensive approach to model optimization for resource-constrained edge computing applications.
+- Simplicity Studio v5
